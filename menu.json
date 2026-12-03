@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-12-01",
+    "name": "Chicken Katsu Bento",
+    "description": "Crispy panko chicken cutlet with tonkatsu sauce, pickled cabbage, tamagoyaki, and steamed rice",
+    "price": 16
+  },
+  {
+    "date": "2026-12-02",
+    "name": "Salmon Teriyaki Bento",
+    "description": "Glazed teriyaki salmon fillet with sesame spinach, kinpira gobo, and steamed rice",
+    "price": 18
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Ginger Pork Bento",
+    "description": "Thinly sliced pork in ginger soy sauce with shredded cabbage, potato salad, and steamed rice",
+    "price": 16
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Ebi Fry Bento",
+    "description": "Golden fried prawns with tartar sauce, hijiki salad, pickled daikon, and steamed rice",
+    "price": 18
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Karaage Bento",
+    "description": "Japanese fried chicken with kewpie mayo, cucumber sunomono, edamame, and steamed rice",
+    "price": 16
+  }
+]
